@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StreamShelf is a student demo for discovering films and documentaries.">
+  <title>BloemShelf | Discover something good</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black px-3 px-lg-5">
+      <a class="navbar-brand fw-bold text-danger" href="#home">BLOEMSHELF</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#catalogue">Browse</a></li>
+          <li class="nav-item"><a class="nav-link" href="#my-list">My List</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-outline-light btn-sm" href="#demo-form">Sign in (demo)</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container py-5">
+        <div class="hero-copy">
+          <p class="text-danger fw-bold mb-2">BLOEMSHELF ORIGINALS</p>
+          <h1>Stories for your<br>next quiet night.</h1>
+          <p class="lead">A student-made place to find films, short stories and documentaries.</p>
+          <a href="#catalogue" class="btn btn-danger me-2">Explore titles</a>
+          <button class="btn btn-outline-light" id="heroDetails">Featured details</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-4" id="catalogue">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-3">
+        <div><p class="eyebrow">PICK YOUR NEXT WATCH</p><h2>Browse the catalogue</h2></div>
+        <div class="filters d-flex flex-wrap gap-2">
+          <label class="visually-hidden" for="searchInput">Search titles</label>
+          <input class="form-control" id="searchInput" type="search" placeholder="Search title or story...">
+          <label class="visually-hidden" for="genreFilter">Filter by genre</label>
+          <select class="form-select" id="genreFilter"><option value="all">All genres</option></select>
+        </div>
+      </div>
+      <p id="catalogueStatus" class="small text-secondary" aria-live="polite">Loading titles...</p>
+      <div class="row g-3" id="catalogueGrid"></div>
+    </section>
+
+    <section class="container py-4" id="my-list">
+      <div class="section-heading"><p class="eyebrow">SAVED FOR LATER</p><h2>My List</h2></div>
+      <p id="listMessage" class="text-secondary">Your list is empty. Use “+ My List” on a title.</p>
+      <div class="row g-3" id="myListGrid"></div>
+    </section>
+
+    <section class="container py-4" id="trailers">
+      <p class="eyebrow">FREE SAMPLE FILMS</p><h2>Watch a trailer</h2>
+      <p class="text-secondary">These links show publicly available Blender Open Movies trailers.</p>
+      <div class="row g-3">
+        <div class="col-md-6"><div class="trailer-box"><h3>Big Buck Bunny</h3><p>A playful animated short from the Blender Foundation.</p><a class="btn btn-danger" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=aqz-KE-bpKQ">Watch trailer on YouTube</a></div></div>
+        <div class="col-md-6"><div class="trailer-box"><h3>Sintel</h3><p>An animated fantasy short from the Blender Foundation.</p><a class="btn btn-danger" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=eRsGyueVLvQ">Watch trailer on YouTube</a></div></div>
+      </div>
+    </section>
+
+    <section class="container py-5" id="demo-form"><!DOCTYPE html>
+    <html>
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title></title>
+    </head>
+    <body>
+    
+    </body>
+    </html>
+      <div class="form-panel">
+        <p class="eyebrow">A FRONT-END DEMONSTRATION</p><h2>Join the movie club</h2>
+        <p class="text-secondary">This sample form does not create an account. Do not enter a real password.</p>
+        <form id="joinForm" class="row g-3" novalidate>
+          <div class="col-md-6"><label for="nameInput" class="form-label">Name</label><input id="nameInput" class="form-control" required minlength="2" placeholder="Your name"></div>
+          <div class="col-md-6"><label for="emailInput" class="form-label">Email</label><input id="emailInput" class="form-control" type="email" required placeholder="name@example.com"></div>
+          <div class="col-12"><button class="btn btn-danger" type="submit">Submit demo form</button><span id="formMessage" class="ms-3" role="status"></span></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="container pb-5" id="about">
+      <p class="eyebrow">ABOUT THE PROJECT</p><h2>Made for curious viewers</h2>
+      <p class="text-secondary about-copy">BloemShelf is a fictional streaming catalogue created for a first-year web design group assignment. It demonstrates browsing, filtering, title details and a saved list. It does not sell subscriptions or host full-length films. Need help? Contact the student team at <a href="mailto:hello@streamshelf.example">hello@streamshelf.example</a>.</p>
+      <details><summary>Does this site create an account?</summary><p>No. The form only displays a demonstration message and does not send or save your details.</p></details>
+      <details><summary>Where do the pictures come from?</summary><p>Sample photography is loaded from Unsplash. Links and attribution are listed in the project report.</p></details>
+    </section>
+  </main>
+
+  <footer class="py-4 px-3 text-center text-secondary"><p class="mb-1">BloemShelf student project · 2026</p><small>Third-party sample images: Unsplash. Trailer links: Blender Open Movies via YouTube.</small></footer>
+
+  <div class="modal fade" id="titleModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark text-light">
+      <div class="modal-header border-secondary"><h2 class="modal-title fs-4" id="modalTitle">Title details</h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer border-secondary" id="modalActions"></div>
+    </div></div>
+  </div>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="siteToast" class="toast text-bg-danger" role="status" aria-live="polite"><div class="toast-body" id="toastText"></div></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

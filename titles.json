@@ -1,0 +1,122 @@
+[
+  {
+    "duration": "3h 1m",
+    "image": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=700&q=80",
+    "description": "The Avengers come together for one last attempt to bring back the people they lost.",
+    "year": 2019,
+    "title": "Avengers: Endgame",
+    "trailer": "https://www.youtube.com/results?search_query=Avengers+Endgame+official+trailer+Marvel",
+    "genre": "Marvel",
+    "id": 1
+  },
+  {
+    "duration": "2h 14m",
+    "image": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80",
+    "description": "T Challa returns to Wakanda and faces a challenge to his place as king.",
+    "year": 2018,
+    "title": "Black Panther",
+    "trailer": "https://www.youtube.com/results?search_query=Black+Panther+official+trailer+Marvel",
+    "genre": "Marvel",
+    "id": 2
+  },
+  {
+    "duration": "2h 28m",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80",
+    "description": "Peter Parker asks for help when the world learns that he is Spider-Man.",
+    "year": 2021,
+    "title": "Spider-Man: No Way Home",
+    "trailer": "https://www.youtube.com/results?search_query=Spider-Man+No+Way+Home+official+trailer",
+    "genre": "Marvel",
+    "id": 3
+  },
+  {
+    "duration": "2h 1m",
+    "image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=80",
+    "description": "A group of space travellers join together to protect a powerful object.",
+    "year": 2014,
+    "title": "Guardians of the Galaxy",
+    "trailer": "https://www.youtube.com/results?search_query=Guardians+of+the+Galaxy+official+trailer+Marvel",
+    "genre": "Marvel",
+    "id": 4
+  },
+  {
+    "duration": "1h 55m",
+    "image": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=80",
+    "description": "A doctor learns about magic after an accident changes his life.",
+    "year": 2016,
+    "title": "Doctor Strange",
+    "trailer": "https://www.youtube.com/results?search_query=Doctor+Strange+official+trailer+Marvel",
+    "genre": "Marvel",
+    "id": 5
+  },
+  {
+    "duration": "1h 15m",
+    "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=700&q=80",
+    "description": "Cinderella hopes to attend the royal ball, with help from her fairy godmother.",
+    "year": 1950,
+    "title": "Cinderella",
+    "trailer": "https://www.youtube.com/results?search_query=Cinderella+1950+official+trailer+Disney",
+    "genre": "Fairy Tale",
+    "id": 6
+  },
+  {
+    "duration": "1h 45m",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80",
+    "description": "A live action retelling of the classic story about Ella and the royal ball.",
+    "year": 2015,
+    "title": "Cinderella",
+    "trailer": "https://www.youtube.com/results?search_query=Cinderella+2015+official+trailer+Disney",
+    "genre": "Fairy Tale",
+    "id": 7
+  },
+  {
+    "duration": "2h 5m",
+    "image": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=80",
+    "description": "Chihiro enters a mysterious spirit world and tries to find a way home.",
+    "year": 2001,
+    "title": "Spirited Away",
+    "trailer": "https://www.youtube.com/results?search_query=Spirited+Away+official+trailer+Studio+Ghibli",
+    "genre": "Anime",
+    "id": 8
+  },
+  {
+    "duration": "1h 26m",
+    "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=700&q=80",
+    "description": "Two sisters move to the countryside and meet a friendly forest spirit.",
+    "year": 1988,
+    "title": "My Neighbor Totoro",
+    "trailer": "https://www.youtube.com/results?search_query=My+Neighbor+Totoro+official+trailer+Studio+Ghibli",
+    "genre": "Anime",
+    "id": 9
+  },
+  {
+    "duration": "1h 57m",
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=80",
+    "description": "Tanjiro and his friends board a train where passengers are disappearing.",
+    "year": 2020,
+    "title": "Demon Slayer: Mugen Train",
+    "trailer": "https://www.youtube.com/results?search_query=Demon+Slayer+Mugen+Train+official+trailer",
+    "genre": "Anime",
+    "id": 10
+  },
+  {
+    "duration": "1h 46m",
+    "image": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80",
+    "description": "Two teenagers find their lives connected in an unexpected way.",
+    "year": 2016,
+    "title": "Your Name",
+    "trailer": "https://www.youtube.com/results?search_query=Your+Name+official+trailer+anime",
+    "genre": "Anime",
+    "id": 11
+  },
+  {
+    "duration": "2h 40m",
+    "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=80",
+    "description": "Sailor Moon and her friends face a new danger from across the galaxy.",
+    "year": 2023,
+    "title": "Sailor Moon Cosmos",
+    "trailer": "https://www.youtube.com/results?search_query=Sailor+Moon+Cosmos+official+trailer",
+    "genre": "Anime",
+    "id": 12
+  }
+]
